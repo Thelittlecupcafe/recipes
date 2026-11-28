@@ -74,12 +74,292 @@ var SECTIONS = [
 
 /* The 3 recipes shown on the home screen */
 var FEATURED = [
-  "vegetable-tortellini-in-brodo",
   "banana-nutella-swirl-bread",
-  "baked-veggie-fritter-bites"
+  "baked-zucchini-fries",
+  "pesto-pumpkin-pasta"
 ];
 
 var RECIPES = [
+  {
+    "id": "creamy-garlic-pasta-bake",
+    "sections": [
+      "everyday"
+    ],
+    "title": "Creamy Garlic Pasta Bake with Leftover Schnitzel and Spinach",
+    "short": "Creamy Garlic Pasta Bake",
+    "dek": "A fridge-clearing bake with leftover schnitzel, spinach and a creamy, cheesy garlic sauce.",
+    "difficulty": "Easy",
+    "hero": "recipe-photos/creamy-garlic-pasta-bake.jpg",
+    "alt": "Golden, bubbling creamy garlic pasta bake with rigatoni in a glass baking dish",
+    "intro": [
+      "Use up that leftover chicken schnitzel, or any schnitzel you have on hand.",
+      "Paired with a creamy, cheesy garlic sauce and spinach, it’s an easy way to clean out the fridge at the end of the week and use up some pantry staples."
+    ],
+    "duo": [
+      [
+        "recipe-photos/creamy-garlic-pasta-bake-2.jpg",
+        "Chopped crumbed schnitzel, a ball of scamorza and a tub of fresh spinach ready to go"
+      ],
+      [
+        "recipe-photos/creamy-garlic-pasta-bake-3.jpg",
+        "A serve of creamy garlic pasta bake with melted golden cheese, spinach and schnitzel"
+      ]
+    ],
+    "tip": "Cook your pasta 4 minutes less than the packet directions, as it will continue cooking in the oven.",
+    "name": "Creamy Garlic Pasta Bake",
+    "ings": [
+      [
+        "Pasta",
+        [
+          "500g rigatoni, penne or spirals"
+        ]
+      ],
+      [
+        "Creamy garlic sauce",
+        [
+          "3 tablespoons butter",
+          "4 cloves garlic, crushed or diced",
+          "3 tablespoons plain flour",
+          "500ml warm milk",
+          "250ml cream",
+          "3 good handfuls Parmesan cheese",
+          "1 heaped teaspoon chicken stock",
+          "Mixed herbs, to taste",
+          "Salt and pepper, to taste"
+        ]
+      ],
+      [
+        "Schnitzel, spinach and topping",
+        [
+          "3 leftover schnitzels (I used veal)",
+          "150g spinach",
+          "200g scamorza (any melting cheese such as dry mozzarella or a grated cheese mix will be fine)"
+        ]
+      ]
+    ],
+    "method": [
+      [
+        "Pasta",
+        [
+          "Boil a pot of salted water and cook your pasta for 4 minutes less than the packet directions."
+        ]
+      ],
+      [
+        "Sauce",
+        [
+          "Melt the butter in a saucepan over medium heat. Add the garlic and cook for 1 minute, then add the flour and whisk into a paste. Continue cooking the flour for 2 minutes.",
+          "Slowly add the warm milk while whisking, to make sure no lumps form. Add the cream and allow the sauce to thicken.",
+          "Add the Parmesan, salt, pepper, stock and herbs, and taste until seasoned to your liking. Set aside."
+        ]
+      ],
+      [
+        "Schnitzel",
+        [
+          "Chop the schnitzels into your desired size. I was catering for a toddler, so I diced mine."
+        ]
+      ],
+      [
+        "Combine and bake",
+        [
+          "Preheat your oven to 180°C conventional. Drain the pasta, leaving a few tablespoons of the pasta water, then combine the pasta, sauce, schnitzel and spinach. Pour into a baking dish.",
+          "Cover with the cheese and bake for 20 to 25 minutes, until golden on top.",
+          "Serve and enjoy!"
+        ]
+      ]
+    ],
+    "after": [
+      [
+        "Notes",
+        "Veal schnitzel is what I had, but chicken or any other leftover schnitzel works just as well. I diced mine small because I have a toddler, but you can leave it in larger pieces if you prefer."
+      ]
+    ]
+  },
+  {
+    "id": "baked-zucchini-fries",
+    "sections": [
+      "everyday",
+      "plant-based"
+    ],
+    "title": "Baked Zucchini Fries with a Parmesan Herb Panko Crumb",
+    "short": "Baked Zucchini Fries",
+    "dek": "Crispy, golden and full of Parmesan and herb flavour: a baked snack, nibble or dinner side.",
+    "difficulty": "Easy",
+    "hero": "recipe-photos/baked-zucchini-fries.jpg",
+    "alt": "Golden baked zucchini fries with a Parmesan herb panko crumb, piled on a white serving plate",
+    "intro": [
+      "Here’s a guilt-free afternoon snack, pre-dinner nibble or even a dinner side. It’s an easy way to help increase your vegetable intake and enjoy it while you’re at it.",
+      "Zucchini is a fairly boring vegetable on its own, but it’s delicious when used the right way. Crispy, golden and full of Parmesan and herb flavour, these are vegetarian and perfect for sharing."
+    ],
+    "tip": "The thinner you slice your zucchini, the crispier your fries will be. I cut mine somewhere between a shoestring and a steak fry.",
+    "serves": "This recipe uses one medium zucchini with the measurements below.",
+    "name": "Baked Zucchini Fries",
+    "ings": [
+      [
+        "Zucchini",
+        [
+          "1 medium zucchini, sliced into chip-sized pieces"
+        ]
+      ],
+      [
+        "Bowl 1: Flour",
+        [
+          "½ cup plain flour",
+          "Salt and pepper"
+        ]
+      ],
+      [
+        "Bowl 2: Egg",
+        [
+          "2 eggs, whisked well"
+        ]
+      ],
+      [
+        "Bowl 3: Crumb",
+        [
+          "150g panko crumbs",
+          "3 big handfuls Parmesan cheese",
+          "Mixed herbs (I used an Italian blend for my toddler)",
+          "Salt and pepper"
+        ]
+      ],
+      [
+        "To bake",
+        [
+          "Extra virgin olive oil, for drizzling (or use oil spray)"
+        ]
+      ],
+      [
+        "To serve (optional)",
+        [
+          "Dipping sauce such as aioli, lemon mayo or garlic dip"
+        ]
+      ]
+    ],
+    "method": [
+      [
+        "Set up",
+        [
+          "Preheat your oven to 200°C and line a baking sheet.",
+          "Set up three bowls. In the first, mix the flour with salt and pepper. In the second, whisk the eggs well. In the third, combine the panko crumbs with the Parmesan, salt, pepper and herbs."
+        ]
+      ],
+      [
+        "Prepare the zucchini",
+        [
+          "Slice the zucchini into chip-sized pieces. The thinner they are, the crispier they will be. I cut mine between a shoestring and a steak fry size."
+        ]
+      ],
+      [
+        "Crumb",
+        [
+          "Dip each piece in the flour, then the egg, then the crumb. Lay them onto your lined baking sheet."
+        ]
+      ],
+      [
+        "Bake",
+        [
+          "Drizzle with oil or spray, then bake for 10 minutes.",
+          "Turn them all over and continue baking for a further 10 to 15 minutes, until nicely golden."
+        ]
+      ],
+      [
+        "Serve",
+        [
+          "Serve while hot and enjoy! Eat them as they are, or add a dipping sauce such as aioli, lemon mayo or garlic dip."
+        ]
+      ]
+    ],
+    "after": [
+      [
+        "Variations to Try",
+        "I used an Italian herb blend for my toddler. For more spice and flavour, try garlic powder, onion powder, paprika, Moroccan seasoning or Cajun seasoning. Any of these would work well."
+      ],
+      [
+        "Leftovers",
+        "Refrigerate leftovers and reheat for a few minutes at 180°C. They will taste just as good, but they won’t crisp up quite as nicely the second time around."
+      ]
+    ]
+  },
+  {
+    "id": "leftover-prawn-pasta",
+    "sections": [
+      "everyday"
+    ],
+    "title": "Leftover Prawn Pasta: A Quick Way to Use Up Christmas Prawns",
+    "short": "Leftover Prawn Pasta",
+    "dek": "Use up leftover Christmas prawns in a fresh, quick pasta that’s on the table in under 30 minutes.",
+    "difficulty": "Easy",
+    "hero": "recipe-photos/leftover-prawn-pasta.jpg",
+    "alt": "Spaghetti tossed in a tomato sauce with prawns, finished with chopped parsley",
+    "intro": [
+      "Easy and quick! Use up those leftover prawns after Christmas lunch and make something new and fresh to keep everyone happy.",
+      "If you’re wanting a mid-week, super quick meal with the extra benefits of some veg and omega 3 from your prawns, then this is it. It’s a time saver and it’s on the table in under 30 minutes."
+    ],
+    "tip": "Your prawns are already cooked, so they don’t need to be cooked a second time. This will make them tough. Toss them through off the heat and let the residual heat warm them.",
+    "name": "Leftover Prawn Pasta",
+    "ings": [
+      [
+        "Pasta and prawns",
+        [
+          "500g fresh or dried spaghetti or linguine (I used spaghetti)",
+          "Any amount of leftover cooked prawns, or 200g raw prawns, peeled and deveined"
+        ]
+      ],
+      [
+        "Sauce",
+        [
+          "Extra virgin olive oil",
+          "1 onion, small diced",
+          "1 carrot, small diced",
+          "2 celery stalks, small diced",
+          "1 jar passata, plus ⅓ jar of water",
+          "Fresh or dried basil, to taste",
+          "Pepper, to taste"
+        ]
+      ],
+      [
+        "To serve",
+        [
+          "Extra basil and parsley, finely chopped (optional)"
+        ]
+      ]
+    ],
+    "method": [
+      [
+        "Pasta",
+        [
+          "Boil a large pot of salted water and cook your pasta as per the packet directions."
+        ]
+      ],
+      [
+        "Sauce",
+        [
+          "Over medium heat, add some extra virgin olive oil, the onion, carrot and celery. This makes your soffritto.",
+          "Allow to soften, then add the passata, the water, pepper and basil. Bring to a simmer while your pasta cooks."
+        ]
+      ],
+      [
+        "Prawns",
+        [
+          "If using leftover cooked prawns, there’s nothing to do yet. They’re added at the end.",
+          "If using raw prawns, add them to the sauce for the last 2 minutes to cook. They won’t take long at all."
+        ]
+      ],
+      [
+        "Toss and serve",
+        [
+          "Once your pasta is cooked and your sauce has reduced, turn off all the heat. Drag the pasta into the sauce along with some of the pasta water, and toss your cooked prawns through. The residual heat will warm the prawns without creating a tough texture.",
+          "Serve and enjoy! Finish with some finely chopped basil and parsley, if desired."
+        ]
+      ]
+    ],
+    "after": [
+      [
+        "Notes",
+        "I removed the tails from my prawns because I have a toddler and it’s just easier for serving, but feel free to leave them on."
+      ]
+    ]
+  },
   {
     "id": "baked-veggie-fritter-bites",
     "sections": [
