@@ -74,12 +74,100 @@ var SECTIONS = [
 
 /* The 3 recipes shown on the home screen */
 var FEATURED = [
-  "banana-nutella-swirl-bread",
-  "baked-zucchini-fries",
-  "pesto-pumpkin-pasta"
+  "pancakes-berries-mascarpone-cream",
+  "leftover-prawn-pasta",
+  "baked-zucchini-fries"
 ];
 
 var RECIPES = [
+  {
+    "id": "pancakes-berries-mascarpone-cream",
+    "sections": [
+      "baking-sweets",
+      "little-helpers"
+    ],
+    "title": "Pancakes with Strawberry Jam, Fresh Berries and Mascarpone Cream: Cooking with a Toddler",
+    "short": "Pancakes with Jam, Berries and Mascarpone Cream",
+    "dek": "Pancakes stacked with strawberry jam, piped mascarpone cream and a pile of fresh berries, perfect to make with a toddler.",
+    "difficulty": "Easy",
+    "hero": "recipe-photos/pancakes-berries-mascarpone-cream.jpg",
+    "alt": "Pancake stack topped with piped mascarpone cream, blueberries, raspberries and blackberries",
+    "intro": [
+      "Cooking with a toddler is messy, memory making and delicious, and these pancakes are the perfect recipe to make together.",
+      "We stack them with strawberry jam, piped mascarpone cream and a pile of fresh berries. Use as many berries as you desire, because it’s the best bit!"
+    ],
+    "tip": "The mascarpone cream was leftover from another recipe, but I use a 2:1 ratio of thickened cream to mascarpone, with icing sugar to taste. Mascarpone splits quickly, so make sure your cream is almost at stiff peaks before adding it, and work fast.",
+    "name": "Pancakes with Strawberry Jam, Fresh Berries and Mascarpone Cream",
+    "ings": [
+      [
+        "Pancakes",
+        [
+          "160g plain flour",
+          "1 tablespoon baking powder",
+          "3 tablespoons sugar",
+          "½ teaspoon salt",
+          "1 cup milk",
+          "1 egg",
+          "4 tablespoons melted butter, plus extra butter for cooking",
+          "Vanilla"
+        ]
+      ],
+      [
+        "Mascarpone cream",
+        [
+          "200g thickened cream",
+          "Icing sugar, to taste (a good amount)",
+          "100g mascarpone"
+        ]
+      ],
+      [
+        "To serve",
+        [
+          "Strawberry jam (I use a real fruit, thick, chunky, home-style jam, but there’s no right answer here, so use the one you enjoy)",
+          "A mix of your favourite berries (I used blueberries, raspberries and blackberries because that’s what we had on hand)"
+        ]
+      ]
+    ],
+    "method": [
+      [
+        "Batter",
+        [
+          "Mix together the flour, salt, baking powder and sugar, and set aside.",
+          "Whisk together the egg, milk, melted butter and vanilla.",
+          "Pour the flour mixture into the liquid and fold until just combined. You still want some lumps in the mixture."
+        ]
+      ],
+      [
+        "Cook",
+        [
+          "Heat a pan with some butter. Once it’s hot and melted, pour in some batter.",
+          "Wait 2–3 minutes until you see lots of bubbles on top of the pancake, then flip it over and cook the other side for 2 minutes, until both sides are golden.",
+          "Continue until you’ve used all the batter."
+        ]
+      ],
+      [
+        "Mascarpone cream",
+        [
+          "Whip the cream with icing sugar until soft peaks form.",
+          "Add the mascarpone and whip until combined and stiff peaks form. This only takes about 1 minute, so be quick, as the mascarpone will split."
+        ]
+      ],
+      [
+        "Stack",
+        [
+          "Wash your berries and add the mascarpone cream to a piping bag.",
+          "Cover a pancake in jam, then add another pancake, and repeat until you’ve created your ideal stack.",
+          "Pipe on the cream and finish with berries."
+        ]
+      ]
+    ],
+    "after": [
+      [
+        "Notes",
+        "There’s no right answer when it comes to the jam or the berries, so use what you enjoy and what you have on hand."
+      ]
+    ]
+  },
   {
     "id": "creamy-garlic-pasta-bake",
     "sections": [
