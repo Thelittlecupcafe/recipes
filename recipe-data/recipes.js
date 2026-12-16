@@ -81,6 +81,106 @@ var FEATURED = [
 
 var RECIPES = [
   {
+    "id": "sausage-ragu",
+    "sections": [
+      "everyday"
+    ],
+    "title": "Sausage Ragu: A Slow Cooked Weekly Favourite",
+    "short": "Sausage Ragu",
+    "dek": "A rich, slow cooked sausage ragu that’s super cheap to make and goes a long way, with a quick version for busy nights.",
+    "difficulty": "Easy",
+    "hero": "recipe-photos/sausage-ragu.jpg",
+    "alt": "Sausage ragu with casarecce",
+    "intro": [
+      "This is a slow cooked sauce, but I’ve also included a quick variation for those short on time. It’s a weekly go-to in our house, definitely my toddler’s favourite, and even better, it’s super cheap to make and it goes a long way!"
+    ],
+    "duo": [
+      [
+        "recipe-photos/sausage-ragu-2.jpg",
+        "The ragu after a long, slow simmer"
+      ]
+    ],
+    "tip": "Use whichever pork sausages you like, even the cheapest if you’re working to a budget. The flavour comes from the herbs, so you’ll get the same result.",
+    "name": "Sausage Ragu",
+    "ings": [
+      [
+        "Soffritto",
+        [
+          "Extra virgin olive oil, a good glug",
+          "1 brown onion, diced",
+          "1 carrot, diced",
+          "1–2 celery stalks, diced"
+        ]
+      ],
+      [
+        "Ragu",
+        [
+          "6–8 pork sausages",
+          "½ cup white wine",
+          "1 jar passata (plain or with basil)",
+          "1 tin diced tomatoes, preferably Italian (or cherry tomatoes for a sweeter taste)",
+          "Water, to rinse out the tin and jar",
+          "Salt and pepper, to taste"
+        ]
+      ],
+      [
+        "Dried herbs",
+        [
+          "Basil, thyme, oregano, fennel and parsley (or use an Italian blend or mixed herbs, whichever you have in the pantry)"
+        ]
+      ],
+      [
+        "To serve",
+        [
+          "Pasta of choice (I tend to use casarecce or penne, but it’s also great with long pasta such as spaghetti)"
+        ]
+      ]
+    ],
+    "method": [
+      [
+        "Soffritto and sausage",
+        [
+          "Over medium–low heat, add a good glug of extra virgin olive oil, the diced onion, carrot and celery. This is your soffritto. Cook for a few minutes, allowing the vegetables to soften.",
+          "Remove the casings from the sausages, then crumble the sausage with your hands into the soffritto. Keep stirring until browned."
+        ]
+      ],
+      [
+        "Sauce",
+        [
+          "Increase the heat and deglaze the pan with the white wine. Allow the alcohol to cook off, which takes about 2 minutes. You’ll be able to smell the difference when it has evaporated.",
+          "Add the passata and the diced tomatoes. Fill the empty tin with water, rinse it into the passata jar, then shake and pour it into the pot so you get every last bit of tomato. If you’re using cherry tomatoes, squish them with the back of a spoon once they’ve heated and softened so they break down into the sauce.",
+          "Stir through and wait for the sauce to begin to bubble, then reduce the heat back to low. Add salt and pepper to taste and the dried herbs."
+        ]
+      ],
+      [
+        "Simmer",
+        [
+          "Simmer uncovered, stirring occasionally, for 2–4 hours. The sauce will reduce and become thick and rich."
+        ]
+      ],
+      [
+        "Pasta",
+        [
+          "Cook your pasta in salted boiling water as per the packet directions, then toss through the sauce."
+        ]
+      ]
+    ],
+    "after": [
+      [
+        "Quick Version (for the time poor)",
+        "Follow the method above, but use 2 jars of passata and ¼ cup of water. It will thicken and still be rich in a much shorter time, about 20–30 minutes."
+      ],
+      [
+        "Storage and Freezing",
+        "Fridge: covered, for up to 3 days. Freezer: airtight, for up to 3 months. Thaw overnight and reheat. Store the sauce only. Don’t add the pasta before storing."
+      ],
+      [
+        "Notes",
+        "This is a rich sauce, so it’s also delicious spooned over mashed potato or polenta in place of pasta."
+      ]
+    ]
+  },
+  {
     "id": "pancakes-berries-mascarpone-cream",
     "sections": [
       "baking-sweets",
